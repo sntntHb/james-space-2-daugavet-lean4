@@ -1,5 +1,7 @@
 # Negative Resolution of Problem 1.1 (`FORM-20755`): The James Space Has No Equivalent 2-Daugavet Norm
 
+[![unsolved-science PR #4892](https://img.shields.io/badge/unsolved--science-PR%20%234892-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4892)
+
 This directory contains a complete, machine-verified negative resolution of **Problem 1.1** (V. M. Kadets, p. 203) from:
 
 > A. M. Plichko and M. M. Popov, *"Some open problems on Banach spaces"*, *Matematychni Studii*, Vol. 38, No. 2 (2012), pp. 203–211. DOI: `10.30970/ms.38.2.203-211` (Diamond Open Access).

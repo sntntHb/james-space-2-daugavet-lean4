@@ -1,0 +1,16 @@
+{
+  "title": "Negative Resolution of Problem 1.1 (FORM-20755): The James Space Has No Equivalent 2-Daugavet Norm",
+  "description": "Pure Lean 4 (Init-only) proof that the James space J does not possess the 2-Daugavet property in any equivalent norm (Plichko & Popov 2012, Problem 1.1 / FORM-20755)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

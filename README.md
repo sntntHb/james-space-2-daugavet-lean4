@@ -1,6 +1,7 @@
 # Negative Resolution of Problem 1.1 (`FORM-20755`): The James Space Has No Equivalent 2-Daugavet Norm
 
 [![unsolved-science PR #4892](https://img.shields.io/badge/unsolved--science-PR%20%234892-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4892)
+[![Verify Lean 4](https://github.com/sntntHb/james-space-2-daugavet-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/james-space-2-daugavet-lean4/actions/workflows/verify.yml)
 
 This directory contains a complete, machine-verified negative resolution of **Problem 1.1** (V. M. Kadets, p. 203) from:
 

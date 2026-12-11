@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Negative Resolution of Problem 1.1 (FORM-20755): The James Space Has No Equivalent 2-Daugavet Norm"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/james-space-2-daugavet-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
